@@ -1,0 +1,141 @@
+#face{
+    height: 40px;
+    width: 40px;
+    background-color: snow;
+    border-radius: 3px;
+    position: absolute;
+}
+*{
+    transition: 1.5s;
+
+}
+body{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 98vh;
+    overflow: hidden;
+}
+
+#borders{
+    width: 40px;
+    height: 40px;
+    background-color: lightblue;
+    position: absolute;
+    left: 583px;
+    z-index: 6464654654654746;
+}
+
+#door{
+height: 15px;
+width: 2px;
+background-color: lightblue;
+position: absolute;
+left: 583px;
+top: 446px;
+}
+
+#door2{
+    height: 15px;
+    width: 2px;
+    background-color: lightblue;
+    position: absolute;
+    left: 583px;
+    top: 421px;
+}
+
+#glasses{
+    width: 10px;
+    height: 25px;
+    background-color: black;
+    position: absolute;
+    left: 626px;
+}
+
+#parent{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 98vh;
+    width: 100%;
+    position: absolute;
+    animation-name: ani;
+}
+#light,#light2{
+height: 6px;
+width: 6px;
+background-color: snow;
+border-radius: 10px;
+position: absolute;
+left: 653px;
+top: 444px;
+}
+#light{
+    top: 449px;
+
+}
+#light2{
+    top: 426px;
+}
+#container{
+    height: 30px;
+    width: 30px;
+    background-color: #E44D2E;
+    position: absolute;
+    left: 300px;
+    left: -500px;
+}
+
+#point{
+    height: 4px;
+    width: 4px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    left:313px;
+    display: none;
+    transition: 1.5s;
+    top: 450px;
+}
+
+#images{
+    mix-blend-mode: multiply;
+    top: 0;
+    height: 100vh;
+    width:   1000vw;
+}
+
+#images img{
+    cursor: pointer;
+top: 0;
+position: relative;
+left: 100px;
+padding-left: 140px;
+padding-top: 10px;
+}
+
+#i1{
+    left: 00px;
+}
+
+button{
+    position: fixed;
+    font-size: 2em;
+cursor: pointer;
+}
+
+#wont{
+    left: -2000px;
+}
+
+#will{
+    left: -1000px;
+    position: absolute;
+}
+#delever{
+    right: 400px;
+    display: none;
+}
+
